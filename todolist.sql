@@ -2,7 +2,7 @@ CREATE DATABASE IF NOT EXISTS todolist;
 
 -- Some older versions of MySQL might require you to add "WITH
 -- mysql_native_password" between "IDENTIFIED" and "BY" in the following query.
-CREATE USER IF NOT EXISTS 'todolist'@'localhost' IDENTIFIED BY 'kHAdjs9?oi';
+CREATE USER IF NOT EXISTS 'todolist'@'localhost' IDENTIFIED BY 'kHAdjs9oi';
 
 GRANT ALL PRIVILEGES ON todolist.* TO 'todolist'@'localhost';
 

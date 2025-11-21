@@ -4,14 +4,15 @@
 // accessing the application at "http://localhost:8888/php-todo-ex/", then
 // BASE_URL should be "/php-todo-ex/". If you are accessing the application at
 // "http://localhost:8888", then BASE_URL should be "/".
-define('BASE_URL', '/php-todo-ex/');
+// define('BASE_URL', '/php-todo-ex/');
 
 // Database connection parameters.
+define('BASE_URL', '/');
 define('DB_USER', 'todolist');
-define('DB_PASS', 'kHAdjs9?oi');
+define('DB_PASS', 'kHAdjs9oi');
 define('DB_NAME', 'todolist');
 define('DB_HOST', '127.0.0.1');
-define('DB_PORT', '8889');
+define('DB_PORT', '3306');
 
 $db = new PDO('mysql:host='.DB_HOST.';port='.DB_PORT.';dbname='.DB_NAME, DB_USER, DB_PASS);
 $items = array();
@@ -110,7 +111,7 @@ $items = $db->query($selectQuery);
       <div class="navbar navbar-dark bg-dark shadow-sm">
         <div class="container d-flex justify-content-between">
           <a href="#" class="navbar-brand d-flex align-items-center">
-            <strong>TodoList</strong>
+            <strong>C'est modifié oh</strong>
           </a>
         </div>
       </div>
